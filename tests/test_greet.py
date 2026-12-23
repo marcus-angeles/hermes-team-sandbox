@@ -9,7 +9,7 @@ from sandbox.greet import greet  # noqa: E402
 
 class GreetTests(unittest.TestCase):
     def test_greets_by_name(self):
-        self.assertEqual(greet("Marcus"), "Hello, Marcus!")
+        self.assertEqual(greet("Ada"), "Hello, Ada!")
 
     def test_strips_whitespace(self):
         self.assertEqual(greet("  team "), "Hello, team!")
